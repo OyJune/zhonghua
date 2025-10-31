@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中华优秀传统文化'两创'设计学数智教学资源平台</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="./css/home.css">
+</head>
+
+<body>
+    <div class="search-container">
+        <input type="text" placeholder="搜索..." class="search-input">
+        <button class="search-button" id="btn">搜索</button>
+    </div>
+    <div class="container">
+        <div style="width: 100%;">
+            <h2 class="main-title">中华优秀传统文化"两创"</h2>
+            <h2 class="main-title">设计学数智教学资源平台</h2>
+        </div>
+        <p class="description">
+            中华优秀传统文化是中华民族的"根"和"魂"，<br>
+            按照习近平总书记系列重要讲话精神，应加强对中华优秀传统文化的创造性转化与创新性发展。其中，创造性转化是指按照时代特点和要求，对那些至今仍有借鉴价值的内涵和陈旧的表现形式加以改造，赋予其新的时代内涵和现代表达形式，激活其生命力；创新性发展是指按照时代的新进步新进展，对中华优秀传统文化的内涵加以补充、拓展、完善，增强其影响力和感召力。
+        </p>
+    </div>
+    <div class="category-container">
+        <div class="category-block visual-design"><a href="./secondaryPage/page1.html">服装服饰设计</a></div>
+        <div class="category-block product-design"><a href="./secondaryPage/page2.html">工业产品设计</a></div>
+        <div class="category-block fashion-design"><a href="./secondaryPage/page3.html">视觉传达设计</a></div>
+        <div class="category-block five-design"><a href="./secondaryPage/page4.html">环境空间设计</a></div>
+    </div>
+
+    <script>
+        $(document).ready(function () {
+            // 初始设置.category-container隐藏
+            $('.category-container').hide();
+
+            // 3秒后.container淡出，然后.category-container淡入
+            setTimeout(function () {
+                $('.container').fadeOut(1000, function () {
+                    $('.category-container').fadeIn(1000);
+                });
+            }, 1500);
+        });
+
+        document.getElementById('btn').addEventListener('click', function () {
+            let inputValue = document.querySelector('.search-input').value;
+            window.location.href = `https://www.baidu.com/s?wd=${inputValue}`;
+        });
+    </script>
+</body>
+
+</html>

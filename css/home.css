@@ -1,0 +1,212 @@
+ :root {
+     font-size: 18px;
+ }
+
+ *{
+    text-decoration: none;
+ }
+
+ body {
+     margin: 0;
+     padding: 0;
+     font-family: "SimSun", "宋体", serif;
+     background-color: #F5F5DC;
+     background-image: url('../img/打底（正片叠底）.jpg'), url('../img/首页背景图片.jpg');
+     background-blend-mode: multiply;
+     background-size: cover;
+     background-position: 0 950px, 0 0;
+     color: #333;
+ }
+
+ .container {
+     width: 90%;
+     height: 100vh;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     max-width: 1200px;
+     margin: 0 auto;
+     padding: 2rem;
+     box-sizing: border-box;
+ }
+
+ .main-title {
+     text-align: center;
+     font-size: 4rem;
+     margin: 0 0 0.5rem 0;
+     color: #000;
+     letter-spacing: 0.3rem;
+     font-family: "STXingkai", "宋体", cursive;
+     width: 100%;
+ }
+
+ .description {
+     text-align: left;
+     font-size: 1rem;
+     color: #8B4513;
+     line-height: 1.8;
+     margin: 2rem auto;
+     max-width: 50rem;
+     width: 100%;
+ }
+
+ .search-container {
+     position: fixed;
+     top: 20px;
+     left: 50%;
+     transform: translateX(-50%);
+     display: flex;
+     gap: 10px;
+     z-index: 1000;
+ }
+
+ .search-input {
+     padding: 10px 15px;
+     border: 1px solid #8B4513;
+     border-radius: 20px;
+     width: 300px;
+     background-color: rgba(255, 255, 255, 0.8);
+     font-family: "SimSun", "宋体", serif;
+ }
+
+ .search-button {
+     padding: 10px 20px;
+     background-color: #8B4513;
+     color: white;
+     border: none;
+     border-radius: 20px;
+     cursor: pointer;
+     font-family: "SimSun", "宋体", serif;
+ }
+
+ .search-button:hover {
+     background-color: #A0522D;
+ }
+
+ .category-container {
+     display: flex;
+     gap: 30px;
+     padding: 30px;
+     background-color: rgba(255, 255, 255, 0.1);
+     backdrop-filter: blur(10px);
+     border-radius: 15px;
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+     border: 1px solid rgba(255, 255, 255, 0.2);
+     transition: all 0.5s ease;
+     position: fixed;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     
+ }
+
+ .category-container a{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    color: #fff;
+    z-index: 999;
+    font-family: "STXingkai", "宋体", 'cursive';
+    
+ }
+
+ .category-block {
+     width: 220px;
+     height: 320px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     color: white;
+     font-size: 24px;
+     writing-mode: vertical-rl;
+     letter-spacing: 3px;
+     border-radius: 10px;
+     transition: all 0.3s ease;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+     position: relative;
+     overflow: hidden;
+     cursor: pointer;
+ }
+
+ .category-block:before {
+     content: '';
+     position: absolute;
+     top: 0;
+     left: 0;
+     right: 0;
+     bottom: 0;
+     background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 50%);
+ }
+
+ .category-block:hover {
+     transform: translateY(-5px);
+     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+ }
+
+ .visual-design {
+     background: url('../img/新二级分类背景图片/服装服饰设计.png') #985b25 no-repeat center/cover;
+ }
+
+ .product-design {
+     background: url('../img/新二级分类背景图片/工业产品设计.png') #5e6a4a no-repeat center/cover;
+ }
+
+ .fashion-design {
+     background: url('../img/新二级分类背景图片/视觉传达设计.png') #b59252 no-repeat center/cover;
+ }
+
+ .five-design {
+     background: url('../img/新二级分类背景图片/环境空间设计.png') #967740 no-repeat center/cover;
+ }
+
+ @media (max-width: 768px) {
+     :root {
+         font-size: 16px;
+     }
+
+     .main-title {
+         font-size: 2rem;
+     }
+
+     .description {
+         font-size: 0.9rem;
+         margin: 2rem auto;
+     }
+
+     .category-block {
+         width: 150px;
+         height: 250px;
+         font-size: 20px;
+     }
+ }
+
+ @media (max-width: 480px) {
+     :root {
+         font-size: 14px;
+     }
+
+     .main-title {
+         font-size: 1.8rem;
+     }
+
+     .description {
+         font-size: 0.85rem;
+         margin: 1.5rem auto;
+         line-height: 1.6;
+     }
+
+     .category-container {
+         flex-direction: column;
+         gap: 10px;
+     }
+
+     .category-block {
+         width: 100%;
+         height: 100px;
+         writing-mode: horizontal-tb;
+         letter-spacing: normal;
+     }
+ }

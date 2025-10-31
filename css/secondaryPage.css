@@ -1,0 +1,180 @@
+* {
+  list-style-type: none;
+  text-decoration: none;
+}
+
+body {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  font-family: "SimSun", "宋体", serif;
+  background-image:url('../img/打底（正片叠底）.jpg'),url('../img/三级分类背景图.png');
+  background-blend-mode: multiply;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: #333;
+  
+}
+
+/* .container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+
+.gallery {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.top {
+  width: 100%;
+  height: 260px;
+  background: url('../img/打底（正片叠底）.jpg') no-repeat center/cover;
+  background-blend-mode: multiply;
+}
+
+.Tbox{
+  width: 1000px;
+  height: 260px;
+  display: flex;
+  align-items: center;
+  margin: auto;
+}
+
+.slider {
+  position: relative;
+  width: 700px;
+  height: 360px; 
+}
+
+.imgbox {
+  width: 310px;
+  height: 100%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+}
+
+.imgbox img {
+  /* 为 li 元素添加阴影效果 */
+  box-shadow: 0 5px 7px rgba(0, 0, 0, 0.9);
+}
+
+.slider .btnbox {
+  width: 100%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+}
+
+.slider .btnbox.right2{
+  width: 120%;
+}
+
+.slider .btnbox span {
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  background-color: rgba(122, 99, 99, 0.8);
+  user-select: none;
+  cursor: pointer;
+}
+
+.carousel-item {
+  position: absolute;
+  width: 270px;
+  height: 370px;
+  /* opacity: 0.8; */
+  transition: transform 0.5s ease, opacity 0.5s ease, z-index 0.5s ease;
+}
+.carousel-item a{
+  width: 100%;
+  height: 100%;
+  display: block;
+  color: white;
+  font-weight: bold;
+  font-family: "微软雅黑";
+  font-size: 18px;
+}
+/* 左侧图片：向左平移+半透明+层级低于主图 */
+.carousel-item.left {
+  transform: translateX(-150px) scale(0.9);
+  z-index: 2;
+}
+
+/* 右侧图片：向右平移+半透明+层级低于主图 */
+.carousel-item.right {
+  transform: translateX(150px) scale(0.9);
+  z-index: 2;
+}
+
+/* 右侧图片：向右平移+半透明+层级低于主图 */
+.carousel-item.right2 {
+  transform: translateX(300px) scale(0.8);
+  z-index: 1;
+}
+
+/* 当前活跃图片：居中+不透明+层级最高 */
+.carousel-item.active {
+  opacity: 1;
+  transform: translateX(0) scale(1);
+  z-index: 3;
+}
+
+.carousel-item img {
+  width: 270px;
+  height: 370px;
+  /* 为 li 元素添加阴影效果 */
+  box-shadow: 0 5px 7px rgba(0, 0, 0, 0.9);
+  /* object-fit: cover; */
+  border-radius: 4px;
+}
+
+.btnbox span:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.Tbox img{
+  width: 130px;
+  border-radius: 5px;
+  box-shadow: 0 5px 5px #333;
+  cursor: pointer;
+  margin-right: 10px;
+}
+.Tbox .Tright{
+  font-family:"华文新魏" ;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+#backToHome {
+  width: 50px;
+  height: 50px;
+  position: fixed;
+  bottom: 30px;
+  right: 50px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  z-index: 1000;
+  border-radius: 50%;
+}
+
+#backToHome:hover {
+  background-color: #0056b3;
+}
